@@ -136,6 +136,14 @@ The project does not include a committed dependency file. Install the main libra
 pip install pandas numpy scikit-learn joblib pillow shap transformers torch requests vaderSentiment
 ```
 
+## Download Dataset
+
+Download the Fakeeddit dataset from the link below
+https://github.com/entitize/Fakeddit
+
+Open this link go to readme, go to the section "Download Text & Metadata" and click the link and from there download the multimodal dataset.
+For images, go to the section "Download image data" and download the data by clicking on the link.
+
 ## Data Preparation
 
 Place the Fakeddit TSV files in the repository working directory:
