@@ -1,0 +1,20 @@
+{
+ "width": "Image width in pixels",
+ "height": "Image height in pixels",
+ "aspect_ratio": "Width divided by height",
+ "megapixels": "Image size in megapixels",
+ "file_size_kb": "File size in kilobytes",
+ "bytes_per_pixel": "File size per pixel (compression density)",
+ "brightness_mean": "Average brightness (0 dark to 255 bright)",
+ "contrast_std": "Contrast: spread of brightness values",
+ "saturation_mean": "Average colour saturation (0 grey to 1 vivid)",
+ "colorfulness": "Colourfulness score (Hasler-Susstrunk; higher is more colourful)",
+ "is_grayscale": "Whether the image is essentially black and white",
+ "sharpness": "Sharpness (variance of the Laplacian; higher is sharper)",
+ "edge_density": "Share of pixels that lie on a strong edge",
+ "entropy": "Information content of the brightness histogram (bits)",
+ "noise_level": "Fine-grain noise (std of difference from a blurred copy)",
+ "ela_mean": "Error-level analysis: average difference after JPEG re-save at quality 90",
+ "ela_p99": "Error-level analysis: 99th-percentile difference after JPEG re-save",
+ "ela_std": "Error-level analysis: variation of the difference across the image"
+}

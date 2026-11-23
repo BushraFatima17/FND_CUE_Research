@@ -1,0 +1,9 @@
+{
+ "clip_sim": "How well the image matches the headline (CLIP similarity)",
+ "clip_sim_vs_others": "How much better the image fits its own headline than random other headlines",
+ "p_photo": "Likelihood the image is a natural photograph",
+ "p_screenshot": "Likelihood the image is a screenshot",
+ "p_meme": "Likelihood the image is a meme or has text overlaid",
+ "p_illustration": "Likelihood the image is an illustration or cartoon",
+ "p_edited": "Likelihood the image is digitally edited or manipulated"
+}

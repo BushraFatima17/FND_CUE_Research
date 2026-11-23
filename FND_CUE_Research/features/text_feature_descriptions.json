@@ -1,0 +1,21 @@
+{
+ "n_words": "Number of words in the headline",
+ "avg_word_len": "Average word length in the headline",
+ "type_token_ratio": "Share of distinct words in the headline",
+ "caps_word_ratio": "Share of words written in ALL CAPS",
+ "upper_char_ratio": "Share of letters that are uppercase",
+ "exclaim_count": "Number of exclamation marks",
+ "question_count": "Number of question marks",
+ "quote_count": "Number of quotation marks",
+ "punct_ratio": "Share of characters that are punctuation",
+ "digit_ratio": "Share of characters that are digits",
+ "has_number": "Whether the headline contains a number",
+ "flesch_reading_ease": "Reading ease of the headline (higher is easier)",
+ "sent_compound": "Overall sentiment of the headline (negative to positive)",
+ "sent_pos": "Share of positive sentiment",
+ "sent_neg": "Share of negative sentiment",
+ "first_person_ratio": "Share of first-person pronouns (I, me, my, we, our)",
+ "second_person_ratio": "Share of second-person pronouns (you, your)",
+ "negation_count": "Number of negation words (not, no, never, nobody, ...)",
+ "absolutist_count": "Number of absolutist or superlative words (always, everyone, worst, ...)"
+}
