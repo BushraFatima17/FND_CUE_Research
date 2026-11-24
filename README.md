@@ -245,13 +245,12 @@ python analyze_llm.py --llm llm/<your-result-file>.jsonl --show 5
 
 For tree stacker
 ```bash
-python llm_adjudicate.py --mode explain
+python llm_adjudicate.py --mode explain --evidence evidence/test_fusion_tree_nometa.jsonl
 ```
 
 For Logistic stacker
 ```bash
-python llm_adjudicate.py --mode explain \
-  --evidence evidence/test_fusion_logistic_nometa.jsonl
+python llm_adjudicate.py --mode explain --evidence evidence/test_fusion_logistic_nometa.jsonl
 ```
 
 Check the quality of generated explanations:
