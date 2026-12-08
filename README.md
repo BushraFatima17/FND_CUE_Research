@@ -1,4 +1,4 @@
-# FND CUE Research
+# LLM Based Fake News Detection
 
 FND Research is a multimodal fake-news detection project that combines headline, image, and LLM-based analysis. The repository trains separate text and visual experts, compares combined multimodal models, extracts interpretable evidence, and asks a local LLM to adjudicate or explain predictions.
 
